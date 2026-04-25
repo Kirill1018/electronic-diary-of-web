@@ -1,0 +1,44 @@
+body {
+    background-color:antiquewhite;
+    color:darkblue;
+}
+a {
+    color:darkcyan;
+}
+table {
+    border: 1px solid darkcyan;
+}
+th {
+    border: 1px solid darkcyan;
+}
+td {
+    border: 1px solid darkcyan;
+}
+#username {
+    background-color:darkcyan;
+    color:aliceblue;
+}
+#password {
+    background-color:darkcyan;
+    color:aliceblue;
+}
+#passSubj {
+    background-color:darkcyan;
+    color:aliceblue;
+}
+#currSubj {
+    background-color:darkblue;
+    color:aliceblue;
+}
+#homWithPosMark {
+    background-color:darkblue;
+    color:aliceblue;
+}
+#homWithBadMark {
+    background-color:darkred;
+    color:aliceblue;
+}
+#hometasksNeedToBeSubm {
+    background-color:darkcyan;
+    color:aliceblue;
+}

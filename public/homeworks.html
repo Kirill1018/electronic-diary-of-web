@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>домашние задания</title>
+</head>
+<body>
+    <a href="/subjects">предметы</a>
+    <a href="/lessons">уроки</a>
+    <h1>домашние задания, сданные на положительную оценку</h1>
+    <table>
+        <thead>
+            <th>время урока</th>
+            <th>тема</th>
+            <th>преподаватель</th>
+            <th>оценка</th>
+            <th>комментарий</th>
+            <th>срок</th>
+        </thead>
+        <tbody id="homWithPosMark"></tbody>
+    </table>
+    <h1>домашние задания, сданные на плохую оценку, требуется пересдать</h1>
+    <table>
+        <thead>
+            <th>время урока</th>
+            <th>тема</th>
+            <th>преподаватель</th>
+            <th>оценка</th>
+            <th>комментарий</th>
+            <th>срок</th>
+        </thead>
+        <tbody id="homWithBadMark"></tbody>
+    </table>
+    <h1>несданные домашние задания, но срок ещё не подошёл</h1>
+    <table>
+        <thead>
+            <th>время урока</th>
+            <th>тема</th>
+            <th>преподаватель</th>
+            <th>срок</th>
+        </thead>
+        <tbody id="hometasksNeedToBeSubm"></tbody>
+    </table>
+</body>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="homeworks.js" type="module"></script>
+</html>
